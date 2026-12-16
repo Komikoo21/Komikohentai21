@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KOMIKOHENTAI21 - Baca Komik</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #101116;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+header {
+  background: #191a22;
+  padding: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo { color: #ff6685; font-size: 23px; font-weight: bold; }
+nav { padding: 15px; background: #20212a; }
+nav a { color: white; margin-right: 15px; text-decoration: none; }
+main { padding: 18px; }
+h2 { margin-top: 25px; }
+.search {
+  width: 100%;
+  padding: 13px;
+  border-radius: 8px;
+  border: 1px solid #444;
+  background: #22232c;
+  color: white;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+.card {
+  background: #20212a;
+  border-radius: 10px;
+  overflow: hidden;
+}
+.card img {
+  width: 100%;
+  aspect-ratio: 3/4;
+  object-fit: cover;
+}
+.card p { padding: 0 10px; }
+small { color: #aaa; }
+footer { text-align: center; padding: 30px; color: #888; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">KOMIKOHENTAI21</div>
+  <div>☰</div>
+</header>
+
+<nav>
+  <a href="#">Beranda</a>
+  <a href="#">Manga</a>
+  <a href="#">Manhwa</a>
+  <a href="#">Manhua</a>
+</nav>
+
+<main>
+  <h2>Jelajahi Komik</h2>
+  <input class="search" placeholder="Cari judul komik...">
+
+  <h2>Komik Terbaru</h2>
+  <div class="grid">
+    <div class="card">
+      <img src="https://placehold.co/300x400/252b40/ffffff?text=Comic+1">
+      <p>Komik Pertama<br><small>Chapter 01</small></p>
+    </div>
+    <div class="card">
+      <img src="https://placehold.co/300x400/392538/ffffff?text=Comic+2">
+      <p>Komik Kedua<br><small>Chapter 01</small></p>
+    </div>
+  </div>
+</main>
+
+<footer>
+  KOMIKOHENTAI21 © 2026
+</footer>
+
+</body>
+</html>
